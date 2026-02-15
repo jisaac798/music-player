@@ -1,0 +1,41 @@
+QMainWindow {
+    background-image: url('D:/jisaac/python/Proyecto feria tec/grupo de la grace/background.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+QDockWidget{
+    background-color: rgb(199, 19, 19);
+    color: white;
+    font-weight: bold;
+}
+
+dock{
+    background-color: rgb(199, 19, 19);
+    color: white;
+    font-weight: bold;
+}
+QlistWidget{
+    background-color: rgba(0,0,0,1);
+    color: white;
+}
+
+QTabWidget::pane {
+    background: rgba(255, 255, 255, 0.15);
+    border: 0;
+}
+
+QTabBar::tab {
+    background-color: rgba(117, 117, 117, 0.5);
+    color: white;
+    font-weight: bold;
+}
+
+QPushButton#button_repeat{
+    background-color: gray;
+    Image: url('"D:\jisaac\python\Proyecto feria tec\grupo de la grace\Imagenes\repetir.png"');
+    border-radius: 20px;
+    padding: 7px;
+}
+
+
